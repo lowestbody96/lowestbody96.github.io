@@ -1,12 +1,19 @@
-There is **my personal Web Site**
+THE PROJECT
+
+**my personal Web Site**
 =======
-Play it by lowestbody96.github.io/ on your Web Browser
+HOW TO USE IT
+
+Access it at lowestbody96.github.io/ on your Web Browser
 =======
-Its on Brazilian Portuguese, my native language
-Counts by 3 pages, the main one and two others to tell about my projects and interests
-In the main page, at it bottom, you will find a timer about how much time the site have been online
+ABOUT IT
+
+It's written in Brazilian Portuguese, my native language
+It consists of three pages, the main one and two others to tell about my projects and interests
+In the main page, at the bottom, you will find a timer about how much time the website has been online
 <img width="960" height="463" alt="image" src="https://github.com/user-attachments/assets/c9a00fdb-bd96-48d1-8180-29fb43983980" />
-
-I didn't use any AI to make it, just got some HTML and CSS tutorials on Youtube (https://share.google/TrWFP3TYRkYspPEUs)
-
-It was kinda easy to make, especially because HTML and CSS are kinda of simple, the fun part was to play with some CSS functions to make the banner and the column of text 
+======
+HOW IT WAS MADE
+I used some external text fonts, Fat Boy and Helvetica Punk, they are from daFont site
+I didn't use any AI to make it, just got some HTML and CSS tutorials on Youtube (the best is https://share.google/TrWFP3TYRkYspPEUs)
+It was kinda easy to make, especially because HTML and CSS are kinda simple, the fun part was to play with some CSS functions to make the banner and the column of text 
