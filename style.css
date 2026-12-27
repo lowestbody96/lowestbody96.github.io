@@ -1,11 +1,11 @@
 @font-face {
     font-family: "ftboy";
-    src: url("fonts/fatboy_slim/fbsbltc.ttf");
+    src: url("fonts/fbsbltc.ttf");
 }
 
 @font-face {
     font-family: "punk";
-    src: url("fonts/Helvetica Punk.ttf");
+    src: url("fonts/Helvetica\ Punk.ttf");
 }
 
 body {
