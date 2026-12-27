@@ -1,25 +1,84 @@
+@font-face {
+    font-family: "ftboy";
+    src: url("fonts/fatboy_slim/fbsbltc.ttf");
+}
+
+@font-face {
+    font-family: "punk";
+    src: url("fonts/Helvetica Punk.ttf");
+}
+
 body {
     background-color: #000000;
     color: #e8e2d6;
     font-family: Georgia, serif;
-    max-width: 800px;
-    margin: 80px auto;
-    padding: 20px;
+    margin: 0;
+    padding: 0;
 }
 
 h1 {
     font-size: 48px;
+    font-family: ftboy;
 }
 
 h2 {
-    color: #c9a66b;
+    color: #ffa200;
+    font-family: punk;
+    font-size: 30px;
 }
 
 p {
-    font-size: 18px;
+    font-size: 24px;
     line-height: 1.7;
 }
 
 a {
     color: #c9a66b;
+}
+
+nav {
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 6fr) minmax(0, 2fr);
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.content {
+    text-align: center;
+    min-width: 0;
+}
+
+.content img {
+    max-width: 100%;
+}
+
+.side-image {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.moldura {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100vh;
+    border: 80px solid transparent;
+    border-image-source: url("https://i.pinimg.com/736x/c5/98/71/c59871ea364739eb089f8e72af49eac2.jpg");
+    border-image-slice: 110;
+    border-image-repeat: round;
+    padding: 30px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
 }
